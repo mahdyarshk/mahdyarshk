@@ -4,8 +4,9 @@
 
 <div align="center" dir="ltr">
 
-<strong>Backend Systems · Android Platform · IoT & Hardware Integrations · Maintainable Product Delivery</strong>
+<strong>Software Systems · Backend Engineering · Android Platform · Practical Solutions</strong>
 
+<br><br>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
@@ -24,13 +25,11 @@
 
 <div dir="ltr" align="left">
 
-Software Engineer focused on backend, platform, and integration-heavy software that stays reliable in real product use.
+Software Engineer focused on building practical, reliable, and maintainable software systems.
 
-I work close to the parts of software where stability matters: APIs, data flows, device integrations, internal tools, and product workflows.
+I enjoy solving complex problems, designing clean solutions, and understanding how different parts of a system connect and work together.
 
-My background covers backend services, Android platform work, IoT integrations, VMS/media systems, automation, reporting, and full-stack delivery.
-
-I like turning messy operational problems into systems that are clear, maintainable, and easy to build on.
+I value thoughtful engineering, clear architecture, and building software that remains useful beyond the first version.
 
 </div>
 
@@ -40,7 +39,11 @@ I like turning messy operational problems into systems that are clear, maintaina
 
 <strong>Have an idea? Let’s ship it!</strong>
 
+<br><br>
 
-<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
+<a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
 </div>
