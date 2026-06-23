@@ -19,17 +19,23 @@
 
 <strong>Backend Systems · Android Platform · IoT & Hardware Integrations · Maintainable Product Delivery</strong>
 
-<br><br>
-
-<p align="center" dir="ltr">
-  <span dir="ltr">Software Engineer focused on backend, platform, and integration-heavy software that stays reliable when it is used in real products.</span>
-</p>
-
-<p align="center" dir="ltr">
-  <span dir="ltr">I like building the parts that make systems work together: APIs, automation, Android platform features, device integrations, internal tools, and clean product workflows.</span>
-</p>
+</div>
 
 <br>
+
+<div dir="ltr" align="left">
+
+Software Engineer focused on backend, platform, and integration-heavy software that stays reliable in real product use.
+
+<br><br>
+
+I build the parts that make systems work together: APIs, automation, Android platform features, device integrations, internal tools, and product workflows that are simple to maintain.
+
+</div>
+
+<br>
+
+<div align="center" dir="ltr">
 
 <a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
