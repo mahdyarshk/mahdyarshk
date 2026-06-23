@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
-<br><br>
+<br>
 
 <strong>Backend Systems · Android Platform · IoT & Hardware Integrations · Maintainable Product Delivery</strong>
 
@@ -26,8 +26,6 @@
 <div dir="ltr" align="left">
 
 Software Engineer focused on backend, platform, and integration-heavy software that stays reliable in real product use.
-
-<br>
 
 I build the parts that make systems work together: APIs, automation, Android platform features, device integrations, internal tools, and product workflows that are simple to maintain.
 
