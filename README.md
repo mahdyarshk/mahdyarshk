@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahdyarshk"><img src="https://img.shields.io/badge/GitHub-mahdyarshk-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mahdyarshk"><img src="https://img.shields.io/badge/LinkedIn-mahdyarshk-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  Backend systems · Android platform software · Workflow systems · IoT integrations · Product engineering
 </p>
 
 ## Skills & Tools
@@ -57,8 +56,4 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/BPMS%20%2F%20Workflow%20Systems-5B5FC7?style=flat-square" alt="BPMS / Workflow Systems" />
   <img src="https://img.shields.io/badge/AI--Assisted%20Coding-FF6F00?style=flat-square" alt="AI-Assisted Coding" />
-</p>
-
-<p align="center">
-  Backend systems · Android platform software · Workflow systems · IoT integrations · Product engineering
 </p>
