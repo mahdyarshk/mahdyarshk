@@ -2,14 +2,14 @@
   <img src="./assets/header.png" alt="Mahdyar Shekari - Software Engineer" width="100%" />
 </p>
 
-<div dir="rtl" align="right">
+<div dir="ltr">
 
 <p>
-  <span dir="ltr"><strong>Software Engineer</strong> focused on practical backend, systems, and platform software that stays reliable in real use.</span>
+  <strong>Software Engineer</strong> focused on practical backend, systems, and platform software that stays reliable in real use.
 </p>
 
 <p>
-  <span dir="ltr">Across Hamta Sharif, freelance projects, Android platform work, and BPM development at VIRA Software, I have worked on backend/full-stack systems, VMS and remote-control platforms, custom Android/AOSP behavior, production Android apps, workflow automation, reporting, and integrations from requirements to delivery.</span>
+  Across Hamta Sharif, freelance projects, Android platform work, and BPM development at VIRA Software, I have worked on backend/full-stack systems, VMS and remote-control platforms, custom Android/AOSP behavior, production Android apps, workflow automation, reporting, and integrations from requirements to delivery.
 </p>
 
 <p align="center" dir="ltr">
@@ -26,7 +26,7 @@
 </p>
 
 <p>
-  <span dir="ltr"><strong>Current focus:</strong> backend systems &middot; Android platform engineering &middot; IoT and hardware integrations &middot; VMS/media workflows &middot; maintainable product delivery.</span>
+  <strong>Current focus:</strong> backend systems &middot; Android platform engineering &middot; IoT and hardware integrations &middot; VMS/media workflows &middot; maintainable product delivery.
 </p>
 
 </div>
