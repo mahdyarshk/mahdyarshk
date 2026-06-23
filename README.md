@@ -38,6 +38,6 @@ Currently focused on:
 
 <strong>Have an idea? Let’s ship it!</strong>
 
-<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=inspire&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
 </div>
