@@ -24,9 +24,7 @@
 
 <div dir="ltr" align="left">
 
-Software Engineer focused on backend systems, Android platform work, and practical software architecture.
-
-I build reliable and maintainable systems across backend services, platform-level Android work, and desktop/application tooling.
+Software Engineer focused on backend systems, Android platform work, and practical software architecture, I build reliable and maintainable systems across backend services, platform-level Android work, and desktop/application tooling.
 
 Currently focused on:
 - Backend and systems engineering
