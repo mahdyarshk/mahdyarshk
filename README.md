@@ -25,7 +25,7 @@
 
 Software Engineer focused on backend, platform, and integration-heavy software that stays reliable in real product use.
 
-I work close to the parts of software where stability matters: APIs, data flows, Android platform behavior, device integrations, internal tools, and product workflows.
+I work close to the parts of software where stability matters: APIs, data flows, device integrations, internal tools, and product workflows.
 
 I like turning messy operational problems into systems that are clear, maintainable, and easy to build on.
 
