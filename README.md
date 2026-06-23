@@ -2,47 +2,52 @@
   <img src="./assets/header.svg" alt="Mahdyar Shekari - Software Engineer" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/mahdyarshk"><img src="https://img.shields.io/badge/GitHub-mahdyarshk-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mahdyar-shekari/"><img src="https://img.shields.io/badge/LinkedIn-Mahdyar%20Shekari-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mahdyarshk&style=flat-square&color=555555" alt="Profile views" />
-</p>
+## About
 
-I build backend services, Android platform software, and integration-heavy systems for real operational environments.
+I build reliable software systems with a focus on backend services, Android platform software, and integration-heavy products.
 
-### What I Do
+My work is usually close to real-world operations: APIs, workflow systems, device/platform services, internal tools, and software that connects hardware, users, and business logic together.
 
-- Backend services, APIs, workflow systems, data processing, and integration layers.
-- Android applications, system apps, device utilities, and platform-level customization.
-- VMS, IoT, hardware integration, remote-control systems, and operational software.
+I care about clean architecture, maintainability, and building systems that are easy to understand, extend, and operate.
 
-### Technologies & Tools
+## What I Work On
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+| Area | Work |
+| --- | --- |
+| Backend & Systems | APIs, services, data processing, automation, integration layers, and server-side application logic. |
+| Android Platform | Android applications, platform-level customization, system apps, device utilities, and AOSP-related work. |
+| Product Engineering | Internal tools, dashboards, desktop apps, and software for real operational environments. |
+| IoT & Integration | Systems that connect devices, networks, services, and user-facing software into one workflow. |
 
-**Backend & Data**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-111827?style=flat-square)
-![WebSocket](https://img.shields.io/badge/WebSocket-2563EB?style=flat-square)
+## Technical Stack
 
-**Platform & Systems**
-![Android SDK](https://img.shields.io/badge/Android%20SDK-3DDC84?style=flat-square&logo=android&logoColor=white)
-![AOSP](https://img.shields.io/badge/AOSP-20232A?style=flat-square&logo=android&logoColor=3DDC84)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square)
-![VMS](https://img.shields.io/badge/VMS-0F766E?style=flat-square)
+**Languages:** Python · TypeScript · JavaScript · Java · Kotlin · Go · C++ · SQL
 
-### Focus
+**Backend:** Node.js · Express.js · FastAPI · Flask · Django · REST APIs · WebSocket
 
-`backend systems` `distributed systems` `Android platform engineering` `IoT systems` `video management systems` `system integration`
+**Data:** PostgreSQL · SQLite · Redis · MongoDB · SQLAlchemy
+
+**Platform & Tools:** Docker · Git · GitHub Actions · NGINX · Linux · Qt/QML · Electron · CMake · Gradle
+
+**Frontend:** React · HTML5 · CSS3 · Vite
+
+## Current Focus
+
+- Building backend and platform systems
+- Improving software architecture and maintainability
+- Working on integration-heavy products
+- Growing a stronger public engineering portfolio
+
+## Selected Projects
+
+More public projects and case studies are being prepared. Current examples include:
+
+- **ReDraw:** A customized game server and web project focused on authentication, account flow, backend cleanup, and deployment improvements.
+- **Axentra UI:** A Qt/QML desktop interface project focused on modern UI structure, system settings, and backend-connected workflows.
+- **Tessera VMS:** A video management system project involving device inputs, encoders, mosaics, backend APIs, and operational UI design.
+
+## Contact
+
+**GitHub:** [github.com/mahdyarshk](https://github.com/mahdyarshk)
+
+**LinkedIn:** [linkedin.com/in/mahdyarshk](https://www.linkedin.com/in/mahdyarshk)
