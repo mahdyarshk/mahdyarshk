@@ -27,7 +27,7 @@
 
 Software Engineer focused on backend, platform, and integration-heavy software that stays reliable in real product use.
 
-<br><br>
+<br>
 
 I build the parts that make systems work together: APIs, automation, Android platform features, device integrations, internal tools, and product workflows that are simple to maintain.
 
