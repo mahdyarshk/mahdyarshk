@@ -6,7 +6,6 @@
 
 <strong>Software Systems · Backend Engineering · Android Platform · Practical Solutions</strong>
 
-<br><br>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
@@ -39,7 +38,6 @@ I value thoughtful engineering, clear architecture, and building software that r
 
 <strong>Have an idea? Let’s ship it!</strong>
 
-<br><br>
 
 <a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
