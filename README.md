@@ -28,7 +28,6 @@ Software Engineer focused on backend systems, Android platform work, and practic
 
 Currently focused on:
 - Backend and systems engineering
-- Android platform / AOSP-related work
 - Practical tools, automation, and product infrastructure
 
 </div>
