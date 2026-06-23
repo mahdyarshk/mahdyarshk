@@ -24,11 +24,14 @@
 
 <div dir="ltr" align="left">
 
-Software Engineer focused on building practical, reliable, and maintainable software systems.
+Software Engineer focused on backend systems, Android platform work, and practical software architecture.
 
-I enjoy solving complex problems, designing clean solutions, and understanding how different parts of a system connect and work together.
+I build reliable and maintainable systems across backend services, platform-level Android work, and desktop/application tooling.
 
-I value thoughtful engineering, clear architecture, and building software that remains useful beyond the first version.
+Currently focused on:
+- Backend and systems engineering
+- Android platform / AOSP-related work
+- Practical tools, automation, and product infrastructure
 
 </div>
 
