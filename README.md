@@ -15,6 +15,7 @@
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
+<br><br>
 
 <strong>Backend Systems · Android Platform · IoT & Hardware Integrations · Maintainable Product Delivery</strong>
 
