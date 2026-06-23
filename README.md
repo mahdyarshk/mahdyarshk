@@ -6,20 +6,26 @@
 
 <img align="right" src="./assets/side.svg" alt="Engineering systems illustration" width="33%" />
 
+<br/>
+
 <p>
-  I build reliable software systems with a focus on backend services, Android platform software, and integration-heavy products for real operational environments.
+  <strong>Software Engineer</strong> building backend systems, Android platform software, and integration-heavy products for real operational environments.
 </p>
 
 <p>
-  My work is usually close to operations: APIs, workflow systems, device and platform services, VMS, IoT integrations, and tools that connect hardware, users, and business logic.
+  I like the parts of software where product logic meets real operations: APIs that stay reliable, device services that behave predictably, and VMS/IoT workflows that connect hardware, users, and business rules without turning into a maze.
 </p>
 
 <p>
-  <strong>Focus:</strong> backend systems &middot; Android platform engineering &middot; IoT integrations &middot; VMS and media systems &middot; product engineering
+  <strong>Current lane:</strong> backend services &middot; Android platform engineering &middot; system apps &middot; VMS/media systems &middot; remote-control and hardware integrations
 </p>
 
 <p>
-  <strong>Engineering style:</strong> clean architecture, maintainable services, practical integrations, and software that is easy to understand, extend, and operate.
+  <strong>How I work:</strong> clear boundaries, practical architecture, observable behavior, and code that another engineer can safely extend six months later.
+</p>
+
+<p>
+  <strong>Public work:</strong> more projects and case studies are being prepared as I clean up internal and product-facing work for sharing.
 </p>
 
 <br clear="right" />
