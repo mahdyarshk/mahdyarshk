@@ -12,7 +12,7 @@
   Across Hamta Sharif, freelance projects, Android platform work, and BPM development at VIRA Software, I have worked on backend/full-stack systems, VMS and remote-control platforms, custom Android/AOSP behavior, production Android apps, workflow automation, reporting, and integrations from requirements to delivery.
 </p>
 
-<p align="center" dir="ltr">
+<div align="center" dir="ltr">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+</div>
 
 <p>
   <strong>Current focus:</strong> backend systems &middot; Android platform engineering &middot; IoT and hardware integrations &middot; VMS/media workflows &middot; maintainable product delivery.
