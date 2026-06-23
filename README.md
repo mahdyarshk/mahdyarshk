@@ -22,11 +22,11 @@
 <br><br>
 
 <p align="center" dir="ltr">
-  Software Engineer focused on building practical backend, platform, and integration-heavy software that stays reliable in real operational use.
+  <span dir="ltr">Software Engineer focused on backend, platform, and integration-heavy software that stays reliable when it is used in real products.</span>
 </p>
 
 <p align="center" dir="ltr">
-  I enjoy turning real-world requirements into maintainable software — connecting services, devices, users, and business logic through clean APIs, automation, integrations, and product-focused engineering.
+  <span dir="ltr">I like building the parts that make systems work together: APIs, automation, Android platform features, device integrations, internal tools, and clean product workflows.</span>
 </p>
 
 <br>
