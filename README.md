@@ -21,25 +21,16 @@
 
 <br><br>
 
-Software Engineer focused on building practical backend, platform, and integration-heavy software that stays reliable in real operational use.
+<p align="center" dir="ltr">
+  Software Engineer focused on building practical backend, platform, and integration-heavy software that stays reliable in real operational use.
+</p>
 
-<br><br>
+<p align="center" dir="ltr">
+  I enjoy turning real-world requirements into maintainable software — connecting services, devices, users, and business logic through clean APIs, automation, integrations, and product-focused engineering.
+</p>
 
-I work on systems that connect services, users, devices, and business processes — from backend APIs and automation tools to Android platform work, IoT integrations, VMS/media workflows, and full-stack product features.
+<br>
 
-<br><br>
-
-<a href="https://www.linkedin.com/in/mahdyarshk/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:mahdyar.shekari@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<a href="https://t.me/mahdyarshk">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-</a>
-<a href="https://mahdyarshk.github.io">
-  <img src="https://img.shields.io/badge/Website-0D1117?style=flat-square&logo=githubpages&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
 
 </div>
