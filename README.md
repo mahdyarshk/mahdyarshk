@@ -2,31 +2,44 @@
   <img src="./assets/header.jpg" alt="Mahdyar Shekari - Software Engineer" width="100%" />
 </p>
 
-<div dir="ltr">
-
 <div align="center" dir="ltr">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</div>
 
-<p>
-  <strong>Backend Systems | IoT & Hardware Integrations | Maintainable Product Delivery</strong>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
-<p>
-  . Software Engineer focused on practical backend, systems, and platform software that stays reliable in real use.
-</p>
+<br><br>
 
-<p>
- . I build systems that connect services, users, devices, and operations, from backend APIs and automation tools to IoT integrations and full-stack product features.
-</p>
+<strong>Backend Systems · Android Platform · IoT & Hardware Integrations · Maintainable Product Delivery</strong>
+
+<br><br>
+
+Software Engineer focused on building practical backend, platform, and integration-heavy software that stays reliable in real operational use.
+
+<br><br>
+
+I work on systems that connect services, users, devices, and business processes — from backend APIs and automation tools to Android platform work, IoT integrations, VMS/media workflows, and full-stack product features.
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/mahdyarshk/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:mahdyar.shekari@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://t.me/mahdyarshk">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+</a>
+<a href="https://mahdyarshk.github.io">
+  <img src="https://img.shields.io/badge/Website-0D1117?style=flat-square&logo=githubpages&logoColor=white" />
+</a>
 
 </div>
