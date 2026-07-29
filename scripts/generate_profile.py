@@ -147,11 +147,26 @@ def fetch_stats(client: GitHubClient, username: str, today: date | None = None) 
 
 
 THEMES = {
-    "light": {"bg": "#f6f8fa", "panel": "#ffffff", "border": "#d0d7de", "text": "#1f2328",
-              "muted": "#59636e", "accent": "#0969da", "green": "#1a7f37", "grid": "#d8dee4"},
-    "dark": {"bg": "#0d1117", "panel": "#161b22", "border": "#30363d", "text": "#f0f6fc",
-             "muted": "#9198a1", "accent": "#58a6ff", "green": "#3fb950", "grid": "#21262d"},
+    "light": {
+        "bg": "#f6f8fa",
+        "text": "#24292f",
+        "muted": "#6e7781",
+        "keyword": "#8250df",
+        "literal": "#0550ae",
+        "section": "#953800",
+    },
+    "dark": {
+        "bg": "#0d1117",
+        "text": "#e6edf3",
+        "muted": "#8b949e",
+        "keyword": "#d2a8ff",
+        "literal": "#79c0ff",
+        "section": "#ffa657",
+    },
 }
+
+PANEL_X = 415
+PANEL_COLUMNS = 56
 
 ASCII_PORTRAIT = (
     "                                          ",
@@ -186,6 +201,30 @@ def xml(value: object) -> str:
     return escape(str(value), quote=True)
 
 
+def section_svg(y: int, title: str) -> str:
+    prefix = f"- {title} "
+    rule = "─" * (PANEL_COLUMNS - len(prefix))
+    return (
+        f'    <tspan x="{PANEL_X}" y="{y}" class="section">{xml(prefix)}</tspan>'
+        f'<tspan class="dots">{rule}</tspan>'
+    )
+
+
+def row_svg(y: int, label: str, value: object) -> str:
+    rendered_value = str(value)
+    maximum_value = PANEL_COLUMNS - len(label) - 6
+    if len(rendered_value) > maximum_value:
+        rendered_value = rendered_value[: maximum_value - 1] + "…"
+    dot_count = PANEL_COLUMNS - len(label) - len(rendered_value) - 5
+    dots = "." * max(1, dot_count)
+    return (
+        f'    <tspan x="{PANEL_X}" y="{y}" class="dots">. </tspan>'
+        f'<tspan class="key">{xml(label)}</tspan>'
+        f'<tspan class="dots">: {dots} </tspan>'
+        f'<tspan class="value">{xml(rendered_value)}</tspan>'
+    )
+
+
 def render_svg(stats: PublicStats, theme_name: str) -> str:
     theme = THEMES[theme_name]
     public_languages = ", ".join(name for name, _ in stats.primary_languages) or "Python"
@@ -197,30 +236,31 @@ def render_svg(stats: PublicStats, theme_name: str) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve" font-family="Consolas,ui-monospace,SFMono-Regular,monospace" font-size="16">
   <title id="title">Mahdyar Shekari — Software Engineer</title>
   <desc id="desc">Terminal-style profile with ASCII portrait, engineering details, contacts, and verified public GitHub statistics.</desc>
-  <style>.key{{fill:{values['green']}}}.value{{fill:{values['accent']}}}.dots{{fill:{values['muted']}}}text,tspan{{white-space:pre}}</style>
+  <style>.key{{fill:{values['keyword']}}}.value{{fill:{values['literal']}}}.section{{fill:{values['section']}}}.dots{{fill:{values['muted']}}}text,tspan{{white-space:pre}}</style>
   <rect width="985" height="530" fill="{values['bg']}" rx="15"/>
   <text x="15" y="30" fill="{values['text']}">
 {portrait}
   </text>
-  <text x="390" y="30" fill="{values['text']}">
-    <tspan x="390" y="30">mahdyar@shekari</tspan><tspan class="dots"> ———————————————————————————————————————</tspan>
-    <tspan x="390" y="55" class="dots">. </tspan><tspan class="key">Name</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Mahdyar Shekari</tspan>
-    <tspan x="390" y="80" class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Software Engineer</tspan>
-    <tspan x="390" y="105" class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="dots"> ......................... </tspan><tspan class="value">Android, Linux</tspan>
-    <tspan x="390" y="130" class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="dots"> ......... </tspan><tspan class="value">Android, Backend, Infrastructure</tspan>
-    <tspan x="390" y="155" class="dots">. </tspan><tspan class="key">Network</tspan><tspan class="dots"> .......... </tspan><tspan class="value">VPN, SIP/VoIP, Systems</tspan>
-    <tspan x="390" y="190" class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="dots"> ... </tspan><tspan class="value">Kotlin, Java, Python</tspan>
-    <tspan x="390" y="215" class="dots">. </tspan><tspan class="key">Languages.Public</tspan><tspan class="dots"> .......... </tspan><tspan class="value">{xml(public_languages)}</tspan>
-    <tspan x="390" y="240" class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="dots"> ......... </tspan><tspan class="value">FastAPI, PostgreSQL, Redis</tspan>
-    <tspan x="390" y="265" class="dots">. </tspan><tspan class="key">Operations</tspan><tspan class="dots"> ........ </tspan><tspan class="value">Linux, Containers, CI/CD</tspan>
-    <tspan x="390" y="310">- Contact</tspan><tspan class="dots"> ——————————————————————————————————————————</tspan>
-    <tspan x="390" y="335" class="dots">. </tspan><tspan class="key">GitHub</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">github.com/{xml(stats.username)}</tspan>
-    <tspan x="390" y="360" class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">@mahdyarshk</tspan>
-    <tspan x="390" y="405">- GitHub Stats</tspan><tspan class="dots"> —————————————————————————————————————</tspan>
-    <tspan x="390" y="430" class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="dots"> ........ </tspan><tspan class="value">{stats.public_repositories}</tspan><tspan> {{</tspan><tspan class="key">Source</tspan><tspan>: </tspan><tspan class="value">{stats.public_source_repositories}</tspan><tspan> | </tspan><tspan class="key">Forks</tspan><tspan>: </tspan><tspan class="value">{stats.public_forks}</tspan><tspan>}}</tspan>
-    <tspan x="390" y="455" class="dots">. </tspan><tspan class="key">Stars</tspan><tspan class="dots"> ........ </tspan><tspan class="value">{stats.stars_received}</tspan><tspan> | </tspan><tspan class="key">Forks received</tspan><tspan>: </tspan><tspan class="value">{stats.forks_received}</tspan>
-    <tspan x="390" y="480" class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">{stats.followers}</tspan>
-    <tspan x="390" y="505" class="dots">. </tspan><tspan class="key">Account uptime</tspan><tspan class="dots"> ................. </tspan><tspan class="value">{stats.account_age_years} years</tspan>
+  <text x="{PANEL_X}" y="30" fill="{values['text']}">
+{section_svg(30, 'User')}
+{row_svg(55, 'Name', 'Mahdyar Shekari')}
+{row_svg(80, 'Role', 'Software Engineer')}
+{row_svg(105, 'OS', 'Android, Linux')}
+{row_svg(130, 'Focus', 'Android, Backend, Infrastructure')}
+{row_svg(155, 'Network', 'VPN, SIP/VoIP, Systems')}
+{row_svg(180, 'Programming', 'Kotlin, Java, Python')}
+{row_svg(205, 'Public languages', public_languages)}
+{row_svg(230, 'Backend', 'FastAPI, PostgreSQL, Redis')}
+{row_svg(255, 'Operations', 'Linux, Containers, CI/CD')}
+{section_svg(295, 'Contact')}
+{row_svg(320, 'GitHub', f'github.com/{stats.username}')}
+{row_svg(345, 'LinkedIn', 'linkedin.com/in/mahdyarshk')}
+{row_svg(370, 'Telegram', '@mahdyarshk')}
+{section_svg(410, 'GitHub Stats')}
+{row_svg(435, 'Repos', f'{stats.public_repositories} ({stats.public_source_repositories} source, {stats.public_forks} forks)')}
+{row_svg(460, 'Stars / forks', f'{stats.stars_received} / {stats.forks_received} received')}
+{row_svg(485, 'Followers', stats.followers)}
+{row_svg(510, 'Account uptime', f'{stats.account_age_years} years')}
   </text>
 </svg>
 '''

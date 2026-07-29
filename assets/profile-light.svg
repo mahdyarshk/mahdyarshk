@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve" font-family="Consolas,ui-monospace,SFMono-Regular,monospace" font-size="16">
   <title id="title">Mahdyar Shekari — Software Engineer</title>
   <desc id="desc">Terminal-style profile with ASCII portrait, engineering details, contacts, and verified public GitHub statistics.</desc>
-  <style>.key{fill:#1a7f37}.value{fill:#0969da}.dots{fill:#59636e}text,tspan{white-space:pre}</style>
+  <style>.key{fill:#8250df}.value{fill:#0550ae}.section{fill:#953800}.dots{fill:#6e7781}text,tspan{white-space:pre}</style>
   <rect width="985" height="530" fill="#f6f8fa" rx="15"/>
-  <text x="15" y="30" fill="#1f2328">
+  <text x="15" y="30" fill="#24292f">
     <tspan x="15" y="30">                                          </tspan>
     <tspan x="15" y="50">                                          </tspan>
     <tspan x="15" y="70">                :.     .,:                </tspan>
@@ -30,24 +30,25 @@
     <tspan x="15" y="490">     .:::::::::::.      .:::::::::::::.     </tspan>
     <tspan x="15" y="510">    .::::::::::::.      .::::::::::::::.    </tspan>
   </text>
-  <text x="390" y="30" fill="#1f2328">
-    <tspan x="390" y="30">mahdyar@shekari</tspan><tspan class="dots"> ———————————————————————————————————————</tspan>
-    <tspan x="390" y="55" class="dots">. </tspan><tspan class="key">Name</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Mahdyar Shekari</tspan>
-    <tspan x="390" y="80" class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Software Engineer</tspan>
-    <tspan x="390" y="105" class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="dots"> ......................... </tspan><tspan class="value">Android, Linux</tspan>
-    <tspan x="390" y="130" class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="dots"> ......... </tspan><tspan class="value">Android, Backend, Infrastructure</tspan>
-    <tspan x="390" y="155" class="dots">. </tspan><tspan class="key">Network</tspan><tspan class="dots"> .......... </tspan><tspan class="value">VPN, SIP/VoIP, Systems</tspan>
-    <tspan x="390" y="190" class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="dots"> ... </tspan><tspan class="value">Kotlin, Java, Python</tspan>
-    <tspan x="390" y="215" class="dots">. </tspan><tspan class="key">Languages.Public</tspan><tspan class="dots"> .......... </tspan><tspan class="value">Python</tspan>
-    <tspan x="390" y="240" class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="dots"> ......... </tspan><tspan class="value">FastAPI, PostgreSQL, Redis</tspan>
-    <tspan x="390" y="265" class="dots">. </tspan><tspan class="key">Operations</tspan><tspan class="dots"> ........ </tspan><tspan class="value">Linux, Containers, CI/CD</tspan>
-    <tspan x="390" y="310">- Contact</tspan><tspan class="dots"> ——————————————————————————————————————————</tspan>
-    <tspan x="390" y="335" class="dots">. </tspan><tspan class="key">GitHub</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">github.com/mahdyarshk</tspan>
-    <tspan x="390" y="360" class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">@mahdyarshk</tspan>
-    <tspan x="390" y="405">- GitHub Stats</tspan><tspan class="dots"> —————————————————————————————————————</tspan>
-    <tspan x="390" y="430" class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="dots"> ........ </tspan><tspan class="value">1</tspan><tspan> {</tspan><tspan class="key">Source</tspan><tspan>: </tspan><tspan class="value">1</tspan><tspan> | </tspan><tspan class="key">Forks</tspan><tspan>: </tspan><tspan class="value">0</tspan><tspan>}</tspan>
-    <tspan x="390" y="455" class="dots">. </tspan><tspan class="key">Stars</tspan><tspan class="dots"> ........ </tspan><tspan class="value">0</tspan><tspan> | </tspan><tspan class="key">Forks received</tspan><tspan>: </tspan><tspan class="value">0</tspan>
-    <tspan x="390" y="480" class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">1</tspan>
-    <tspan x="390" y="505" class="dots">. </tspan><tspan class="key">Account uptime</tspan><tspan class="dots"> ................. </tspan><tspan class="value">6 years</tspan>
+  <text x="415" y="30" fill="#24292f">
+    <tspan x="415" y="30" class="section">- User </tspan><tspan class="dots">─────────────────────────────────────────────────</tspan>
+    <tspan x="415" y="55" class="dots">. </tspan><tspan class="key">Name</tspan><tspan class="dots">: ................................ </tspan><tspan class="value">Mahdyar Shekari</tspan>
+    <tspan x="415" y="80" class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="dots">: .............................. </tspan><tspan class="value">Software Engineer</tspan>
+    <tspan x="415" y="105" class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="dots">: ................................... </tspan><tspan class="value">Android, Linux</tspan>
+    <tspan x="415" y="130" class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="dots">: .............. </tspan><tspan class="value">Android, Backend, Infrastructure</tspan>
+    <tspan x="415" y="155" class="dots">. </tspan><tspan class="key">Network</tspan><tspan class="dots">: ...................... </tspan><tspan class="value">VPN, SIP/VoIP, Systems</tspan>
+    <tspan x="415" y="180" class="dots">. </tspan><tspan class="key">Programming</tspan><tspan class="dots">: .................... </tspan><tspan class="value">Kotlin, Java, Python</tspan>
+    <tspan x="415" y="205" class="dots">. </tspan><tspan class="key">Public languages</tspan><tspan class="dots">: ............................. </tspan><tspan class="value">Python</tspan>
+    <tspan x="415" y="230" class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="dots">: .................. </tspan><tspan class="value">FastAPI, PostgreSQL, Redis</tspan>
+    <tspan x="415" y="255" class="dots">. </tspan><tspan class="key">Operations</tspan><tspan class="dots">: ................. </tspan><tspan class="value">Linux, Containers, CI/CD</tspan>
+    <tspan x="415" y="295" class="section">- Contact </tspan><tspan class="dots">──────────────────────────────────────────────</tspan>
+    <tspan x="415" y="320" class="dots">. </tspan><tspan class="key">GitHub</tspan><tspan class="dots">: ........................ </tspan><tspan class="value">github.com/mahdyarshk</tspan>
+    <tspan x="415" y="345" class="dots">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="dots">: ................. </tspan><tspan class="value">linkedin.com/in/mahdyarshk</tspan>
+    <tspan x="415" y="370" class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="dots">: ................................ </tspan><tspan class="value">@mahdyarshk</tspan>
+    <tspan x="415" y="410" class="section">- GitHub Stats </tspan><tspan class="dots">─────────────────────────────────────────</tspan>
+    <tspan x="415" y="435" class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="dots">: ......................... </tspan><tspan class="value">1 (1 source, 0 forks)</tspan>
+    <tspan x="415" y="460" class="dots">. </tspan><tspan class="key">Stars / forks</tspan><tspan class="dots">: ........................ </tspan><tspan class="value">0 / 0 received</tspan>
+    <tspan x="415" y="485" class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="dots">: ......................................... </tspan><tspan class="value">1</tspan>
+    <tspan x="415" y="510" class="dots">. </tspan><tspan class="key">Account uptime</tspan><tspan class="dots">: .............................. </tspan><tspan class="value">6 years</tspan>
   </text>
 </svg>
