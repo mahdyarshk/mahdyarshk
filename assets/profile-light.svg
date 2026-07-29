@@ -20,7 +20,7 @@
     <text x="660" y="205" fill="#59636e" font-size="14">stars / forks received</text><text x="944" y="205" text-anchor="end" fill="#1f2328" font-size="15">0 / 0</text>
     <text x="660" y="232" fill="#59636e" font-size="14">followers</text><text x="944" y="232" text-anchor="end" fill="#1f2328" font-size="15">1</text>
     <text x="660" y="259" fill="#59636e" font-size="14">account since</text><text x="944" y="259" text-anchor="end" fill="#1f2328" font-size="15">2020</text>
-    <text x="660" y="291" fill="#59636e" font-size="12">languages: public language data pending</text>
+    <text x="660" y="291" fill="#59636e" font-size="12">languages: Python</text>
     <text x="660" y="318" fill="#59636e" font-size="12">recent: profile generator</text>
   </g>
 </svg>

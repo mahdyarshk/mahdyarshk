@@ -4,7 +4,12 @@
   "api_scope": "Public owned repositories visible through GitHub REST API",
   "followers": 1,
   "forks_received": 0,
-  "primary_languages": [],
+  "primary_languages": [
+    [
+      "Python",
+      1
+    ]
+  ],
   "public_forks": 0,
   "public_repositories": 1,
   "public_source_repositories": 1,
