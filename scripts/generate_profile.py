@@ -153,6 +153,34 @@ THEMES = {
              "muted": "#9198a1", "accent": "#58a6ff", "green": "#3fb950", "grid": "#21262d"},
 }
 
+ASCII_PORTRAIT = (
+    "                                          ",
+    "                                          ",
+    "                :.     .,:                ",
+    "              :            :              ",
+    "               0MxxooxOMM.                ",
+    "              H           :               ",
+    "                &    && %  0:             ",
+    "             O #o.S  Hx.S  #G:            ",
+    "            .                S:            ",
+    "             M              @o             ",
+    "             :M            O:              ",
+    "               &         % ,              ",
+    "                o      %%                 ",
+    "                  .#GG#@  x               ",
+    "                  ,@   #;                 ",
+    "                     %#                   ",
+    "               .::::::::::.               ",
+    "            .::::::::::::::::.            ",
+    "          .:::::::.    .:::::::.          ",
+    "         .:::::::.      .::::::::.         ",
+    "        .::::::::.      .::::::::::.        ",
+    "       .:::::::::.      .:::::::::::.       ",
+    "      .::::::::::.      .::::::::::::.      ",
+    "     .:::::::::::.      .:::::::::::::.     ",
+    "    .::::::::::::.      .::::::::::::::.    ",
+)
+
 
 def xml(value: object) -> str:
     return escape(str(value), quote=True)
@@ -160,34 +188,40 @@ def xml(value: object) -> str:
 
 def render_svg(stats: PublicStats, theme_name: str) -> str:
     theme = THEMES[theme_name]
-    languages = " · ".join(name for name, _ in stats.primary_languages) or "public language data pending"
-    project = stats.recent_projects[0][0] if stats.recent_projects else "profile generator"
+    public_languages = ", ".join(name for name, _ in stats.primary_languages) or "Python"
     values = {key: xml(value) for key, value in theme.items()}
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+    portrait = "\n".join(
+        f'    <tspan x="15" y="{30 + index * 20}">{xml(line)}</tspan>'
+        for index, line in enumerate(ASCII_PORTRAIT)
+    )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve" font-family="Consolas,ui-monospace,SFMono-Regular,monospace" font-size="16">
   <title id="title">Mahdyar Shekari — Software Engineer</title>
-  <desc id="desc">Engineering console showing Android, backend, Linux, networking focus and verified public GitHub statistics.</desc>
-  <rect width="1000" height="360" rx="18" fill="{values['bg']}"/>
-  <path d="M28 72H972M630 72V332" stroke="{values['grid']}" stroke-width="1"/>
-  <rect x="18" y="18" width="964" height="324" rx="13" fill="{values['panel']}" stroke="{values['border']}"/>
-  <circle cx="42" cy="44" r="6" fill="#ff5f57"/><circle cx="62" cy="44" r="6" fill="#febc2e"/><circle cx="82" cy="44" r="6" fill="#28c840"/>
-  <text x="105" y="50" fill="{values['muted']}" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">mahdyar@engineering-workstation:~</text>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
-    <text x="42" y="112" fill="{values['green']}" font-size="16">$ identity --public</text>
-    <text x="42" y="151" fill="{values['text']}" font-size="30" font-weight="700">Mahdyar Shekari</text>
-    <text x="42" y="179" fill="{values['accent']}" font-size="18">Software Engineer</text>
-    <text x="42" y="224" fill="{values['muted']}" font-size="15">ANDROID  /  BACKEND  /  LINUX  /  NETWORKS</text>
-    <text x="42" y="259" fill="{values['text']}" font-size="14">Build useful apps. Operate reliable systems.</text>
-    <text x="42" y="286" fill="{values['text']}" font-size="14">Trace failures across code, network, and infrastructure.</text>
-    <text x="42" y="318" fill="{values['muted']}" font-size="12">github.com/{xml(stats.username)}</text>
-    <text x="660" y="112" fill="{values['green']}" font-size="16">$ github --public-signal</text>
-    <text x="660" y="151" fill="{values['muted']}" font-size="14">owned repositories</text><text x="944" y="151" text-anchor="end" fill="{values['text']}" font-size="15">{stats.public_repositories}</text>
-    <text x="660" y="178" fill="{values['muted']}" font-size="14">source / forks</text><text x="944" y="178" text-anchor="end" fill="{values['text']}" font-size="15">{stats.public_source_repositories} / {stats.public_forks}</text>
-    <text x="660" y="205" fill="{values['muted']}" font-size="14">stars / forks received</text><text x="944" y="205" text-anchor="end" fill="{values['text']}" font-size="15">{stats.stars_received} / {stats.forks_received}</text>
-    <text x="660" y="232" fill="{values['muted']}" font-size="14">followers</text><text x="944" y="232" text-anchor="end" fill="{values['text']}" font-size="15">{stats.followers}</text>
-    <text x="660" y="259" fill="{values['muted']}" font-size="14">account since</text><text x="944" y="259" text-anchor="end" fill="{values['text']}" font-size="15">{stats.account_since}</text>
-    <text x="660" y="291" fill="{values['muted']}" font-size="12">languages: {xml(languages)}</text>
-    <text x="660" y="318" fill="{values['muted']}" font-size="12">recent: {xml(project)}</text>
-  </g>
+  <desc id="desc">Terminal-style profile with ASCII portrait, engineering details, contacts, and verified public GitHub statistics.</desc>
+  <style>.key{{fill:{values['green']}}}.value{{fill:{values['accent']}}}.dots{{fill:{values['muted']}}}text,tspan{{white-space:pre}}</style>
+  <rect width="985" height="530" fill="{values['bg']}" rx="15"/>
+  <text x="15" y="30" fill="{values['text']}">
+{portrait}
+  </text>
+  <text x="390" y="30" fill="{values['text']}">
+    <tspan x="390" y="30">mahdyar@shekari</tspan><tspan class="dots"> ———————————————————————————————————————</tspan>
+    <tspan x="390" y="55" class="dots">. </tspan><tspan class="key">Name</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Mahdyar Shekari</tspan>
+    <tspan x="390" y="80" class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Software Engineer</tspan>
+    <tspan x="390" y="105" class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="dots"> ......................... </tspan><tspan class="value">Android, Linux</tspan>
+    <tspan x="390" y="130" class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="dots"> ......... </tspan><tspan class="value">Android, Backend, Infrastructure</tspan>
+    <tspan x="390" y="155" class="dots">. </tspan><tspan class="key">Network</tspan><tspan class="dots"> .......... </tspan><tspan class="value">VPN, SIP/VoIP, Systems</tspan>
+    <tspan x="390" y="190" class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="dots"> ... </tspan><tspan class="value">Kotlin, Java, Python</tspan>
+    <tspan x="390" y="215" class="dots">. </tspan><tspan class="key">Languages.Public</tspan><tspan class="dots"> .......... </tspan><tspan class="value">{xml(public_languages)}</tspan>
+    <tspan x="390" y="240" class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="dots"> ......... </tspan><tspan class="value">FastAPI, PostgreSQL, Redis</tspan>
+    <tspan x="390" y="265" class="dots">. </tspan><tspan class="key">Operations</tspan><tspan class="dots"> ........ </tspan><tspan class="value">Linux, Containers, CI/CD</tspan>
+    <tspan x="390" y="310">- Contact</tspan><tspan class="dots"> ——————————————————————————————————————————</tspan>
+    <tspan x="390" y="335" class="dots">. </tspan><tspan class="key">GitHub</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">github.com/{xml(stats.username)}</tspan>
+    <tspan x="390" y="360" class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">@mahdyarshk</tspan>
+    <tspan x="390" y="405">- GitHub Stats</tspan><tspan class="dots"> —————————————————————————————————————</tspan>
+    <tspan x="390" y="430" class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="dots"> ........ </tspan><tspan class="value">{stats.public_repositories}</tspan><tspan> {{</tspan><tspan class="key">Source</tspan><tspan>: </tspan><tspan class="value">{stats.public_source_repositories}</tspan><tspan> | </tspan><tspan class="key">Forks</tspan><tspan>: </tspan><tspan class="value">{stats.public_forks}</tspan><tspan>}}</tspan>
+    <tspan x="390" y="455" class="dots">. </tspan><tspan class="key">Stars</tspan><tspan class="dots"> ........ </tspan><tspan class="value">{stats.stars_received}</tspan><tspan> | </tspan><tspan class="key">Forks received</tspan><tspan>: </tspan><tspan class="value">{stats.forks_received}</tspan>
+    <tspan x="390" y="480" class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">{stats.followers}</tspan>
+    <tspan x="390" y="505" class="dots">. </tspan><tspan class="key">Account uptime</tspan><tspan class="dots"> ................. </tspan><tspan class="value">{stats.account_age_years} years</tspan>
+  </text>
 </svg>
 '''
 

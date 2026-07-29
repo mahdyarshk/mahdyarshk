@@ -1,26 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve" font-family="Consolas,ui-monospace,SFMono-Regular,monospace" font-size="16">
   <title id="title">Mahdyar Shekari — Software Engineer</title>
-  <desc id="desc">Engineering console showing Android, backend, Linux, networking focus and verified public GitHub statistics.</desc>
-  <rect width="1000" height="360" rx="18" fill="#f6f8fa"/>
-  <path d="M28 72H972M630 72V332" stroke="#d8dee4" stroke-width="1"/>
-  <rect x="18" y="18" width="964" height="324" rx="13" fill="#ffffff" stroke="#d0d7de"/>
-  <circle cx="42" cy="44" r="6" fill="#ff5f57"/><circle cx="62" cy="44" r="6" fill="#febc2e"/><circle cx="82" cy="44" r="6" fill="#28c840"/>
-  <text x="105" y="50" fill="#59636e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">mahdyar@engineering-workstation:~</text>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
-    <text x="42" y="112" fill="#1a7f37" font-size="16">$ identity --public</text>
-    <text x="42" y="151" fill="#1f2328" font-size="30" font-weight="700">Mahdyar Shekari</text>
-    <text x="42" y="179" fill="#0969da" font-size="18">Software Engineer</text>
-    <text x="42" y="224" fill="#59636e" font-size="15">ANDROID  /  BACKEND  /  LINUX  /  NETWORKS</text>
-    <text x="42" y="259" fill="#1f2328" font-size="14">Build useful apps. Operate reliable systems.</text>
-    <text x="42" y="286" fill="#1f2328" font-size="14">Trace failures across code, network, and infrastructure.</text>
-    <text x="42" y="318" fill="#59636e" font-size="12">github.com/mahdyarshk</text>
-    <text x="660" y="112" fill="#1a7f37" font-size="16">$ github --public-signal</text>
-    <text x="660" y="151" fill="#59636e" font-size="14">owned repositories</text><text x="944" y="151" text-anchor="end" fill="#1f2328" font-size="15">1</text>
-    <text x="660" y="178" fill="#59636e" font-size="14">source / forks</text><text x="944" y="178" text-anchor="end" fill="#1f2328" font-size="15">1 / 0</text>
-    <text x="660" y="205" fill="#59636e" font-size="14">stars / forks received</text><text x="944" y="205" text-anchor="end" fill="#1f2328" font-size="15">0 / 0</text>
-    <text x="660" y="232" fill="#59636e" font-size="14">followers</text><text x="944" y="232" text-anchor="end" fill="#1f2328" font-size="15">1</text>
-    <text x="660" y="259" fill="#59636e" font-size="14">account since</text><text x="944" y="259" text-anchor="end" fill="#1f2328" font-size="15">2020</text>
-    <text x="660" y="291" fill="#59636e" font-size="12">languages: Python</text>
-    <text x="660" y="318" fill="#59636e" font-size="12">recent: profile generator</text>
-  </g>
+  <desc id="desc">Terminal-style profile with ASCII portrait, engineering details, contacts, and verified public GitHub statistics.</desc>
+  <style>.key{fill:#1a7f37}.value{fill:#0969da}.dots{fill:#59636e}text,tspan{white-space:pre}</style>
+  <rect width="985" height="530" fill="#f6f8fa" rx="15"/>
+  <text x="15" y="30" fill="#1f2328">
+    <tspan x="15" y="30">                                          </tspan>
+    <tspan x="15" y="50">                                          </tspan>
+    <tspan x="15" y="70">                :.     .,:                </tspan>
+    <tspan x="15" y="90">              :            :              </tspan>
+    <tspan x="15" y="110">               0MxxooxOMM.                </tspan>
+    <tspan x="15" y="130">              H           :               </tspan>
+    <tspan x="15" y="150">                &amp;    &amp;&amp; %  0:             </tspan>
+    <tspan x="15" y="170">             O #o.S  Hx.S  #G:            </tspan>
+    <tspan x="15" y="190">            .                S:            </tspan>
+    <tspan x="15" y="210">             M              @o             </tspan>
+    <tspan x="15" y="230">             :M            O:              </tspan>
+    <tspan x="15" y="250">               &amp;         % ,              </tspan>
+    <tspan x="15" y="270">                o      %%                 </tspan>
+    <tspan x="15" y="290">                  .#GG#@  x               </tspan>
+    <tspan x="15" y="310">                  ,@   #;                 </tspan>
+    <tspan x="15" y="330">                     %#                   </tspan>
+    <tspan x="15" y="350">               .::::::::::.               </tspan>
+    <tspan x="15" y="370">            .::::::::::::::::.            </tspan>
+    <tspan x="15" y="390">          .:::::::.    .:::::::.          </tspan>
+    <tspan x="15" y="410">         .:::::::.      .::::::::.         </tspan>
+    <tspan x="15" y="430">        .::::::::.      .::::::::::.        </tspan>
+    <tspan x="15" y="450">       .:::::::::.      .:::::::::::.       </tspan>
+    <tspan x="15" y="470">      .::::::::::.      .::::::::::::.      </tspan>
+    <tspan x="15" y="490">     .:::::::::::.      .:::::::::::::.     </tspan>
+    <tspan x="15" y="510">    .::::::::::::.      .::::::::::::::.    </tspan>
+  </text>
+  <text x="390" y="30" fill="#1f2328">
+    <tspan x="390" y="30">mahdyar@shekari</tspan><tspan class="dots"> ———————————————————————————————————————</tspan>
+    <tspan x="390" y="55" class="dots">. </tspan><tspan class="key">Name</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Mahdyar Shekari</tspan>
+    <tspan x="390" y="80" class="dots">. </tspan><tspan class="key">Role</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Software Engineer</tspan>
+    <tspan x="390" y="105" class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="dots"> ......................... </tspan><tspan class="value">Android, Linux</tspan>
+    <tspan x="390" y="130" class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="dots"> ......... </tspan><tspan class="value">Android, Backend, Infrastructure</tspan>
+    <tspan x="390" y="155" class="dots">. </tspan><tspan class="key">Network</tspan><tspan class="dots"> .......... </tspan><tspan class="value">VPN, SIP/VoIP, Systems</tspan>
+    <tspan x="390" y="190" class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="dots"> ... </tspan><tspan class="value">Kotlin, Java, Python</tspan>
+    <tspan x="390" y="215" class="dots">. </tspan><tspan class="key">Languages.Public</tspan><tspan class="dots"> .......... </tspan><tspan class="value">Python</tspan>
+    <tspan x="390" y="240" class="dots">. </tspan><tspan class="key">Backend</tspan><tspan class="dots"> ......... </tspan><tspan class="value">FastAPI, PostgreSQL, Redis</tspan>
+    <tspan x="390" y="265" class="dots">. </tspan><tspan class="key">Operations</tspan><tspan class="dots"> ........ </tspan><tspan class="value">Linux, Containers, CI/CD</tspan>
+    <tspan x="390" y="310">- Contact</tspan><tspan class="dots"> ——————————————————————————————————————————</tspan>
+    <tspan x="390" y="335" class="dots">. </tspan><tspan class="key">GitHub</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">github.com/mahdyarshk</tspan>
+    <tspan x="390" y="360" class="dots">. </tspan><tspan class="key">Telegram</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">@mahdyarshk</tspan>
+    <tspan x="390" y="405">- GitHub Stats</tspan><tspan class="dots"> —————————————————————————————————————</tspan>
+    <tspan x="390" y="430" class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="dots"> ........ </tspan><tspan class="value">1</tspan><tspan> {</tspan><tspan class="key">Source</tspan><tspan>: </tspan><tspan class="value">1</tspan><tspan> | </tspan><tspan class="key">Forks</tspan><tspan>: </tspan><tspan class="value">0</tspan><tspan>}</tspan>
+    <tspan x="390" y="455" class="dots">. </tspan><tspan class="key">Stars</tspan><tspan class="dots"> ........ </tspan><tspan class="value">0</tspan><tspan> | </tspan><tspan class="key">Forks received</tspan><tspan>: </tspan><tspan class="value">0</tspan>
+    <tspan x="390" y="480" class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="dots"> ............................. </tspan><tspan class="value">1</tspan>
+    <tspan x="390" y="505" class="dots">. </tspan><tspan class="key">Account uptime</tspan><tspan class="dots"> ................. </tspan><tspan class="value">6 years</tspan>
+  </text>
 </svg>
