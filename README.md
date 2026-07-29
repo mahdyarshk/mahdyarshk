@@ -1,43 +1,39 @@
-<p align="center">
-  <img src="./assets/header.jpg" alt="Mahdyar Shekari - Software Engineer" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+  <img src="./assets/profile-light.svg" alt="Mahdyar Shekari — Software Engineer focused on Android, backend systems, Linux, and networking" width="100%">
+</picture>
 
-<div align="center" dir="ltr">
+## Hello, I’m Mahdyar
 
-<strong>Software Systems · Backend Engineering · Android Platform · Practical Solutions</strong>
+Software Engineer building practical systems where application code meets infrastructure: Android clients, backend services, Linux automation, and network-aware software.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+I care about clear boundaries, reliable deployment, useful observability, and software that keeps working outside ideal conditions.
 
-</div>
+### Current engineering focus
 
-<br><br>
+- Android applications and platform work with Kotlin and Java
+- Backend services, data pipelines, and operational tooling
+- Linux, containers, CI/CD, and repeatable deployment
+- Networking, VPN, SIP/VoIP, and infrastructure diagnostics
 
-<div dir="ltr" align="left">
+### Selected public work
 
-Software Engineer focused on backend systems, Android platform work, and practical software architecture, I build reliable and maintainable systems across backend services, platform-level Android work, and desktop/application tooling.
+- **[Dynamic GitHub profile](https://github.com/mahdyarshk/mahdyarshk)** — stdlib Python generator, deterministic light/dark SVG output, public GitHub API metrics, tests, caching, and daily GitHub Actions updates.
 
-Currently focused on:
+Public project portfolio is being curated deliberately. Private and internal work stays private.
 
-* Backend and systems engineering
-* Practical tools, automation, and product infrastructure
+### Technical toolkit
 
-</div>
+```text
+Applications   Android · Kotlin · Java
+Backend        Python · FastAPI · PostgreSQL · Redis
+Operations     Linux · containers · CI/CD · shell automation
+Networks       SIP/VoIP · VPN · routing · service diagnostics
+```
 
-<br>
+### Connect
 
-<div align="center" dir="ltr">
+[GitHub](https://github.com/mahdyarshk) · [Telegram](https://t.me/mahdyarshk)
 
-<strong>Have an idea? Let’s ship it!</strong>
-
-<a href="https://www.linkedin.com/in/mahdyarshk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="mailto:mahdyar.shekari@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://t.me/mahdyarshk"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://mahdyarshk.github.io"><img src="https://img.shields.io/badge/Website-238636?style=flat-square&logo=githubpages&logoColor=white" /></a>
-
-</div>
+<sub>Dashboard uses public GitHub data only. API-limited values are labeled in generator documentation.</sub>
