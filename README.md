@@ -1,0 +1,6 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/terminal-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" width="100%" alt="Mahdyar Shekari — Software Engineer | Backend &amp; Platform. Tehran, Iran. Over six years of professional software engineering experience. I build reliable software systems through thoughtful architecture, practical engineering, and end-to-end technical ownership. Backend: Services, REST APIs, database design, data management, integrations, and automation. Platform: Linux, Android, AOSP, device management, and industrial software. Software engineering: Architecture, system design, debugging, reliability, and end-to-end technical ownership. Infrastructure: Docker, Linux, Git, Bash, CI/CD, and build and release automation. Primary: Kotlin, Python, PHP, Java, JavaScript, and TypeScript. Additional languages: Go, Rust, C++, and C#. Deepening my expertise in Go, backend engineering, platform development, and reliable software architecture.">
+</picture>

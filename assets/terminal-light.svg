@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="432" viewBox="0 0 800 432" font-family="Consolas, Menlo, monospace">
+<title>Mahdyar Shekari | Engineering profile</title>
+<circle cx="28" cy="16" r="3.5" fill="#0a66c2"/>
+<circle cx="42" cy="16" r="3.5" fill="#496079"/>
+<circle cx="56" cy="16" r="3.5" fill="#496079"/>
+<text x="79" y="21" fill="#496079" font-size="13">mahdyar@tehran  ~  zsh</text>
+<path d="M1 32H799" stroke="#ccdae9"/>
+<text x="24" y="55" fill="#006b58" font-size="14" font-weight="700">&gt; whoami</text>
+<text x="24" y="101" fill="#132235" font-size="48" font-weight="700">Mahdyar Shekari</text>
+<text x="24" y="132" fill="#0a66c2" font-size="23" font-weight="700">Software Engineer | Backend &amp; Platform</text>
+<text x="24" y="157" fill="#496079" font-size="16">Tehran, Iran · 6+ years of experience</text>
+<text x="24" y="181" fill="#132235" font-size="16">I build reliable software through thoughtful architecture,</text>
+<text x="24" y="201" fill="#132235" font-size="16">practical engineering, and end-to-end ownership.</text>
+<path d="M1 214H799" stroke="#ccdae9"/>
+<text x="24" y="236" fill="#006b58" font-size="14" font-weight="700">&gt; cat engineering.yaml</text>
+<text x="24" y="260" fill="#0a66c2" font-size="16" font-weight="700">Backend</text>
+<text x="24" y="279" fill="#132235" font-size="16">Services, REST APIs, database design,</text>
+<text x="24" y="297" fill="#132235" font-size="16">data, integrations and automation</text>
+<text x="410" y="260" fill="#0a66c2" font-size="16" font-weight="700">Platform</text>
+<text x="410" y="279" fill="#132235" font-size="16">Linux, Android, AOSP, device</text>
+<text x="410" y="297" fill="#132235" font-size="16">management and industrial software</text>
+<text x="24" y="321" fill="#0a66c2" font-size="16" font-weight="700">Software engineering</text>
+<text x="24" y="340" fill="#132235" font-size="16">Architecture, system design,</text>
+<text x="24" y="358" fill="#132235" font-size="16">debugging and reliability</text>
+<text x="410" y="321" fill="#0a66c2" font-size="16" font-weight="700">Infrastructure</text>
+<text x="410" y="340" fill="#132235" font-size="16">Docker, Linux, Git, Bash, CI/CD,</text>
+<text x="410" y="358" fill="#132235" font-size="16">build and release automation</text>
+<path d="M1 376H799" stroke="#ccdae9"/>
+<text x="24" y="397" fill="#0a66c2" font-size="15" font-weight="700">Stack</text>
+<text x="83" y="397" fill="#132235" font-size="15">Kotlin, Python, PHP, Java, JS, TS</text>
+<text x="83" y="418" fill="#496079" font-size="15">Also: Go, Rust, C++, C#</text>
+<text x="410" y="397" fill="#0a66c2" font-size="15" font-weight="700">Focus</text>
+<text x="469" y="397" fill="#132235" font-size="15">Go, backend and platform work,</text>
+<text x="469" y="418" fill="#132235" font-size="15">reliable software architecture.</text>
+<rect x=".5" y=".5" width="799" height="431" fill="none" stroke="#ccdae9"/>
+</svg>
