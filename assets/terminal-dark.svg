@@ -1,21 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="848" viewBox="0 0 800 848" font-family="Consolas, Menlo, monospace">
-<rect width="100%" height="100%" fill="#0c121c"/>
 <title>Mahdyar Shekari — Software Engineer | Backend &amp; Platform</title>
-<rect x="0" y="0" width="800" height="44" rx="0" fill="#161f2d"/>
+<desc>Mahdyar Shekari — Software Engineer | Backend &amp; Platform. Tehran, Iran. Over six years of professional software engineering experience. I build reliable software systems through thoughtful architecture, practical engineering, and end-to-end technical ownership. Backend: Services, REST APIs, database design, data management, integrations, and automation. Platform: Linux, Android, AOSP, device management, and industrial software. Software engineering: Architecture, system design, debugging, reliability, and end-to-end technical ownership. Infrastructure: Docker, Linux, Git, Bash, CI/CD, and build and release automation. Primary: Kotlin, Python, PHP, Java, JavaScript, and TypeScript. Additional languages: Go, Rust, C++, and C#. Deepening my expertise in Go, backend engineering, platform development, and reliable software architecture. Email: mahdyarshk@gmail.com. LinkedIn: linkedin.com/in/mahdyarshk.</desc>
 <rect x="0" y="43" width="800" height="1" rx="0" fill="#304056"/>
 <rect x="30" y="18" width="8" height="8" rx="4" fill="#70b8ff"/>
 <rect x="46" y="18" width="8" height="8" rx="4" fill="#a2b3c9"/>
 <rect x="62" y="18" width="8" height="8" rx="4" fill="#a2b3c9"/>
 <text x="400" y="27" fill="#a2b3c9" font-size="16" font-weight="400" text-anchor="middle">mahdyar@tehran  ~  zsh</text>
 <text x="30" y="83" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
-<text x="52" y="83" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="start">whoami</text>
+<text x="52" y="83" fill="#70E0C1" font-size="18" font-weight="700" text-anchor="start">whoami</text>
 <text x="30" y="128" fill="#edf3fc" font-size="50" font-weight="700" text-anchor="start">Mahdyar Shekari</text>
 <text x="30" y="164" fill="#70b8ff" font-size="24" font-weight="700" text-anchor="start">Software Engineer | Backend &amp; Platform</text>
 <text x="30" y="195" fill="#a2b3c9" font-size="18" font-weight="400" text-anchor="start">Tehran, Iran · 6+ years of experience</text>
 <text x="30" y="227" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">I build reliable software systems through thoughtful architecture,</text>
 <text x="30" y="253" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">practical engineering, and end-to-end technical ownership.</text>
 <text x="30" y="294" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
-<text x="52" y="294" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="start">cat engineering.yaml</text>
+<text x="52" y="294" fill="#70E0C1" font-size="18" font-weight="700" text-anchor="start">cat engineering.yaml</text>
 <text x="30" y="325" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">Backend:</text>
 <text x="210" y="325" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">Services, REST APIs, database design, data</text>
 <text x="210" y="351" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">management, integrations and automation</text>
@@ -34,12 +33,12 @@
 <text x="30" y="615" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">Additional:</text>
 <text x="210" y="615" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">Go, Rust, C++ and C#</text>
 <text x="30" y="656" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
-<text x="52" y="656" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="start">cat current-focus.txt</text>
+<text x="52" y="656" fill="#70E0C1" font-size="18" font-weight="700" text-anchor="start">cat current-focus.txt</text>
 <text x="30" y="687" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">Deepening my expertise in Go, backend engineering, platform</text>
 <text x="30" y="713" fill="#edf3fc" font-size="18" font-weight="400" text-anchor="start">development and reliable software architecture.</text>
 <text x="30" y="753" fill="#70b8ff" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
-<text x="52" y="753" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="start">contact --list</text>
-<text x="30" y="784" fill="#70b8ff" font-size="18" font-weight="400" text-anchor="start">mahdyarshk@gmail.com</text>
-<text x="30" y="810" fill="#70b8ff" font-size="18" font-weight="400" text-anchor="start">linkedin.com/in/mahdyarshk</text>
+<text x="52" y="753" fill="#70E0C1" font-size="18" font-weight="700" text-anchor="start">contact --list</text>
+<a href="mailto:mahdyarshk@gmail.com"><text x="30" y="784" fill="#70b8ff" font-size="18" font-weight="400" text-anchor="start">mahdyarshk@gmail.com</text></a>
+<a href="https://www.linkedin.com/in/mahdyarshk"><text x="30" y="810" fill="#70b8ff" font-size="18" font-weight="400" text-anchor="start">linkedin.com/in/mahdyarshk</text></a>
 <rect x=".5" y=".5" width="799" height="847" fill="none" stroke="#304056"/>
 </svg>
