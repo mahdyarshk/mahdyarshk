@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="908" viewBox="0 0 360 908" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#0c121c"/>
+<title>Mahdyar Shekari — Software Engineer | Backend &amp; Platform</title>
+<rect x="0" y="0" width="360" height="36" rx="0" fill="#161f2d"/>
+<rect x="0" y="35" width="360" height="1" rx="0" fill="#304056"/>
+<rect x="16" y="14" width="8" height="8" rx="4" fill="#70b8ff"/>
+<rect x="32" y="14" width="8" height="8" rx="4" fill="#a2b3c9"/>
+<rect x="48" y="14" width="8" height="8" rx="4" fill="#a2b3c9"/>
+<text x="180" y="23" fill="#a2b3c9" font-size="13" font-weight="400" text-anchor="middle">mahdyar@tehran  ~  zsh</text>
+<text x="16" y="65" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">&gt;</text>
+<text x="38" y="65" fill="#edf3fc" font-size="14" font-weight="700" text-anchor="start">whoami</text>
+<text x="16" y="98" fill="#edf3fc" font-size="32" font-weight="700" text-anchor="start">Mahdyar Shekari</text>
+<text x="16" y="124" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Software Engineer | Backend &amp; Platform</text>
+<text x="16" y="150" fill="#a2b3c9" font-size="14" font-weight="400" text-anchor="start">Tehran, Iran · 6+ years of experience</text>
+<text x="16" y="177" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">I build reliable software systems</text>
+<text x="16" y="198" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">through thoughtful architecture,</text>
+<text x="16" y="219" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">practical engineering, and end-to-end</text>
+<text x="16" y="240" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">technical ownership.</text>
+<text x="16" y="276" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">&gt;</text>
+<text x="38" y="276" fill="#edf3fc" font-size="14" font-weight="700" text-anchor="start">cat engineering.yaml</text>
+<text x="16" y="302" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Backend:</text>
+<text x="30" y="323" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Services, REST APIs, database design,</text>
+<text x="30" y="344" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">data management, integrations and</text>
+<text x="30" y="365" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">automation</text>
+<text x="16" y="392" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Platform:</text>
+<text x="30" y="413" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Linux, Android, AOSP, device</text>
+<text x="30" y="434" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">management and industrial software</text>
+<text x="16" y="461" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Engineering:</text>
+<text x="30" y="482" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Architecture, system design,</text>
+<text x="30" y="503" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">debugging and reliability</text>
+<text x="16" y="530" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Infrastructure:</text>
+<text x="30" y="551" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Docker, Linux, Git, Bash, CI/CD and</text>
+<text x="30" y="572" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">build and release automation</text>
+<text x="16" y="599" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Languages:</text>
+<text x="30" y="620" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Kotlin, Python, PHP, Java, JavaScript</text>
+<text x="30" y="641" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">and TypeScript</text>
+<text x="16" y="668" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">Additional:</text>
+<text x="30" y="689" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Go, Rust, C++ and C#</text>
+<text x="16" y="725" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">&gt;</text>
+<text x="38" y="725" fill="#edf3fc" font-size="14" font-weight="700" text-anchor="start">cat current-focus.txt</text>
+<text x="16" y="751" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">Deepening my expertise in Go, backend</text>
+<text x="16" y="772" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">engineering, platform development and</text>
+<text x="16" y="793" fill="#edf3fc" font-size="14" font-weight="400" text-anchor="start">reliable software architecture.</text>
+<text x="16" y="828" fill="#70b8ff" font-size="14" font-weight="700" text-anchor="start">&gt;</text>
+<text x="38" y="828" fill="#edf3fc" font-size="14" font-weight="700" text-anchor="start">contact --list</text>
+<text x="16" y="854" fill="#70b8ff" font-size="14" font-weight="400" text-anchor="start">mahdyarshk@gmail.com</text>
+<text x="16" y="875" fill="#70b8ff" font-size="14" font-weight="400" text-anchor="start">linkedin.com/in/mahdyarshk</text>
+<rect x=".5" y=".5" width="359" height="907" fill="none" stroke="#304056"/>
+</svg>

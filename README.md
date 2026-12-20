@@ -1,37 +1,42 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-    <img src="assets/terminal-light.svg" alt="" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
+  <source media="(max-width: 767px)" srcset="assets/terminal-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" width="100%" alt="Mahdyar Shekari — Software Engineer | Backend &amp; Platform. Full text profile below.">
+</picture>
 
-<p><code>&gt; whoami</code></p>
+[Email Mahdyar](mailto:mahdyarshk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mahdyarshk)
+
+<details>
+<summary>Read the profile as text</summary>
 
 # Mahdyar Shekari
 
 **Software Engineer | Backend & Platform**
 
-Building reliable software systems through thoughtful architecture, practical engineering, and end-to-end technical ownership.
+I build reliable software systems through thoughtful architecture, practical engineering, and end-to-end technical ownership.
 
-Tehran, Iran · 6+ years in professional software engineering
+Tehran, Iran · Over six years of professional software engineering experience
 
-## `cat engineering.yaml`
+## Engineering
 
 - **Backend** — Services, REST APIs, database design, data management, integrations, and automation.
 - **Platform** — Linux, Android, AOSP, device management, and industrial software.
 - **Software engineering** — Architecture, system design, debugging, reliability, and end-to-end technical ownership.
 - **Infrastructure** — Docker, Linux, Git, Bash, CI/CD, and build and release automation.
 
-## `cat stack.txt`
+## Languages
 
-**Languages:** Kotlin, Python, PHP, Java, JavaScript, and TypeScript.  
+**Primary:** Kotlin, Python, PHP, Java, JavaScript, and TypeScript.
+
 **Additional languages:** Go, Rust, C++, and C#.
 
-## `cat current-focus.txt`
+## Current focus
 
 Deepening my expertise in Go, backend engineering, platform development, and reliable software architecture.
 
-## `contact --list`
+## Contact
 
-[Email](mailto:mahdyarshk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mahdyarshk)
+[mahdyarshk@gmail.com](mailto:mahdyarshk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mahdyarshk)
+
+</details>

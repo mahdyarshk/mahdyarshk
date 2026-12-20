@@ -1,18 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
-  <title id="title">Terminal profile header, light theme</title>
-  <desc id="desc">A quiet terminal window motif with a blue accent and fine grid detail.</desc>
-  <rect width="960" height="156" rx="14" fill="#f6f8fa"/>
-  <rect x="1" y="1" width="958" height="154" rx="13" fill="none" stroke="#d0d7de"/>
-  <path d="M0 42h960" stroke="#d8dee4"/>
-  <circle cx="23" cy="22" r="4" fill="#8c959f"/>
-  <circle cx="39" cy="22" r="4" fill="#8c959f"/>
-  <circle cx="55" cy="22" r="4" fill="#8c959f"/>
-  <text x="78" y="26" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.1">MAHDYAR / ENGINEERING PROFILE</text>
-  <path d="M716 42v114M838 42v114" stroke="#eaeef2"/>
-  <path d="M0 118h716M716 80h244" stroke="#eaeef2"/>
-  <rect x="38" y="96" width="36" height="3" rx="1.5" fill="#0a66c2"/>
-  <text x="738" y="74" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1">ENGINEERING</text>
-  <text x="738" y="101" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">reliable by design</text>
-  <circle cx="738" cy="131" r="3" fill="#1a7f37"/>
-  <text x="750" y="135" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">Backend &amp; Platform Engineering</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="848" viewBox="0 0 800 848" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<title>Mahdyar Shekari — Software Engineer | Backend &amp; Platform</title>
+<rect x="0" y="0" width="800" height="44" rx="0" fill="#eef3f9"/>
+<rect x="0" y="43" width="800" height="1" rx="0" fill="#ccdae9"/>
+<rect x="30" y="18" width="8" height="8" rx="4" fill="#0A66C2"/>
+<rect x="46" y="18" width="8" height="8" rx="4" fill="#496079"/>
+<rect x="62" y="18" width="8" height="8" rx="4" fill="#496079"/>
+<text x="400" y="27" fill="#496079" font-size="16" font-weight="400" text-anchor="middle">mahdyar@tehran  ~  zsh</text>
+<text x="30" y="83" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
+<text x="52" y="83" fill="#132235" font-size="18" font-weight="700" text-anchor="start">whoami</text>
+<text x="30" y="128" fill="#132235" font-size="50" font-weight="700" text-anchor="start">Mahdyar Shekari</text>
+<text x="30" y="164" fill="#0A66C2" font-size="24" font-weight="700" text-anchor="start">Software Engineer | Backend &amp; Platform</text>
+<text x="30" y="195" fill="#496079" font-size="18" font-weight="400" text-anchor="start">Tehran, Iran · 6+ years of experience</text>
+<text x="30" y="227" fill="#132235" font-size="18" font-weight="400" text-anchor="start">I build reliable software systems through thoughtful architecture,</text>
+<text x="30" y="253" fill="#132235" font-size="18" font-weight="400" text-anchor="start">practical engineering, and end-to-end technical ownership.</text>
+<text x="30" y="294" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
+<text x="52" y="294" fill="#132235" font-size="18" font-weight="700" text-anchor="start">cat engineering.yaml</text>
+<text x="30" y="325" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Backend:</text>
+<text x="210" y="325" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Services, REST APIs, database design, data</text>
+<text x="210" y="351" fill="#132235" font-size="18" font-weight="400" text-anchor="start">management, integrations and automation</text>
+<text x="30" y="383" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Platform:</text>
+<text x="210" y="383" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Linux, Android, AOSP, device management and</text>
+<text x="210" y="409" fill="#132235" font-size="18" font-weight="400" text-anchor="start">industrial software</text>
+<text x="30" y="441" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Engineering:</text>
+<text x="210" y="441" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Architecture, system design, debugging and</text>
+<text x="210" y="467" fill="#132235" font-size="18" font-weight="400" text-anchor="start">reliability</text>
+<text x="30" y="499" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Infrastructure:</text>
+<text x="210" y="499" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Docker, Linux, Git, Bash, CI/CD and build and</text>
+<text x="210" y="525" fill="#132235" font-size="18" font-weight="400" text-anchor="start">release automation</text>
+<text x="30" y="557" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Languages:</text>
+<text x="210" y="557" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Kotlin, Python, PHP, Java, JavaScript and</text>
+<text x="210" y="583" fill="#132235" font-size="18" font-weight="400" text-anchor="start">TypeScript</text>
+<text x="30" y="615" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">Additional:</text>
+<text x="210" y="615" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Go, Rust, C++ and C#</text>
+<text x="30" y="656" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
+<text x="52" y="656" fill="#132235" font-size="18" font-weight="700" text-anchor="start">cat current-focus.txt</text>
+<text x="30" y="687" fill="#132235" font-size="18" font-weight="400" text-anchor="start">Deepening my expertise in Go, backend engineering, platform</text>
+<text x="30" y="713" fill="#132235" font-size="18" font-weight="400" text-anchor="start">development and reliable software architecture.</text>
+<text x="30" y="753" fill="#0A66C2" font-size="18" font-weight="700" text-anchor="start">&gt;</text>
+<text x="52" y="753" fill="#132235" font-size="18" font-weight="700" text-anchor="start">contact --list</text>
+<text x="30" y="784" fill="#0A66C2" font-size="18" font-weight="400" text-anchor="start">mahdyarshk@gmail.com</text>
+<text x="30" y="810" fill="#0A66C2" font-size="18" font-weight="400" text-anchor="start">linkedin.com/in/mahdyarshk</text>
+<rect x=".5" y=".5" width="799" height="847" fill="none" stroke="#ccdae9"/>
 </svg>
