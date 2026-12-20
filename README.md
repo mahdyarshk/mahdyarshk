@@ -6,6 +6,8 @@
   </picture>
 </p>
 
+<p><code>&gt; whoami</code></p>
+
 # Mahdyar Shekari
 
 **Software Engineer | Backend & Platform**
@@ -16,20 +18,15 @@ Tehran, Iran · 6+ years in professional software engineering
 
 ## `cat engineering.yaml`
 
-| Area | Work |
-| --- | --- |
-| **Backend** | Services, REST APIs, database design, data management, integrations, and automation |
-| **Platform** | Linux, Android, AOSP, device management, and industrial software |
-| **Software engineering** | Architecture, system design, debugging, reliability, and end-to-end technical ownership |
-| **Infrastructure** | Docker, Linux, Git, Bash, CI/CD, and build and release automation |
+- **Backend** — Services, REST APIs, database design, data management, integrations, and automation.
+- **Platform** — Linux, Android, AOSP, device management, and industrial software.
+- **Software engineering** — Architecture, system design, debugging, reliability, and end-to-end technical ownership.
+- **Infrastructure** — Docker, Linux, Git, Bash, CI/CD, and build and release automation.
 
 ## `cat stack.txt`
 
-**Languages**  
-Kotlin · Python · PHP · Java · JavaScript · TypeScript
-
-**Additional languages**  
-Go · Rust · C++ · C#
+**Languages:** Kotlin, Python, PHP, Java, JavaScript, and TypeScript.  
+**Additional languages:** Go, Rust, C++, and C#.
 
 ## `cat current-focus.txt`
 

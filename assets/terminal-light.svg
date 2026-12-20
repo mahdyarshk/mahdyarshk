@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
   <title id="title">Terminal profile header, light theme</title>
-  <desc id="desc">A quiet terminal window motif with a blue prompt and fine grid detail.</desc>
+  <desc id="desc">A quiet terminal window motif with a blue accent and fine grid detail.</desc>
   <rect width="960" height="156" rx="14" fill="#f6f8fa"/>
   <rect x="1" y="1" width="958" height="154" rx="13" fill="none" stroke="#d0d7de"/>
   <path d="M0 42h960" stroke="#d8dee4"/>
@@ -10,10 +10,9 @@
   <text x="78" y="26" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.1">MAHDYAR / ENGINEERING PROFILE</text>
   <path d="M716 42v114M838 42v114" stroke="#eaeef2"/>
   <path d="M0 118h716M716 80h244" stroke="#eaeef2"/>
-  <text x="38" y="79" fill="#0a66c2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">&gt; whoami</text>
   <rect x="38" y="96" width="36" height="3" rx="1.5" fill="#0a66c2"/>
-  <text x="738" y="74" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1">SYSTEM</text>
+  <text x="738" y="74" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1">ENGINEERING</text>
   <text x="738" y="101" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">reliable by design</text>
   <circle cx="738" cy="131" r="3" fill="#1a7f37"/>
-  <text x="750" y="135" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">open to good problems</text>
+  <text x="750" y="135" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">Backend &amp; Platform Engineering</text>
 </svg>
